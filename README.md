@@ -1,16 +1,31 @@
-## Hi there 👋
+# Manuel Orta
 
-<!--
-**manuelOS-INF/manuelOS-INF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Animación de redes y sistemas ASIR](./asir-redes.gif)
 
-Here are some ideas to get you started:
+## Índice
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Manuel Orta](#manuel-orta)
+  - [Índice](#índice)
+  - [Mis estudios](#mis-estudios)
+  - [Mis proyectos](#mis-proyectos)
+
+## Mis estudios
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Estudios</th>
+      <th>Nota media</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</td>
+      <td>7,5</td>
+    </tr>
+  </tbody>
+</table>
+
+## Mis proyectos
+
+[Ver mi currículum](./curriculum.pdf)
